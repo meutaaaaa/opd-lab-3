@@ -1,7 +1,11 @@
 extends CharacterBody2D
 
 const WALK_FORCE = 600
+<<<<<<< HEAD
 const WALK_MAX_SPEED = 300
+=======
+const WALK_MAX_SPEED = 100
+>>>>>>> e9cd0ef (Уменьшена константа WALK_MAX_SPEED в player.gd)
 const STOP_FORCE = 1300
 const JUMP_SPEED = 200
 
